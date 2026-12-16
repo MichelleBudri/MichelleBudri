@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 674" width="1000" height="674" role="img" aria-label="Mission control. Michelle Budri Bognar, software developer in Brazil, building software that feels made for people. Currently learning software architecture, advanced TypeScript, accessibility, mobile performance and AI engineering. 837 GitHub contributions in the last year. Moon today: Waxing Crescent.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 674" width="1000" height="674" role="img" aria-label="Mission control. Michelle Budri Bognar, software developer in Brazil, building software that feels made for people. Currently learning software architecture, advanced TypeScript, accessibility, mobile performance and AI engineering. 837 GitHub contributions in the last year. Moon today: First Quarter.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#04050f"/><stop offset="55%" stop-color="#0a0922"/><stop offset="100%" stop-color="#170e33"/>
@@ -134,7 +134,7 @@
         <circle cx="104" cy="116" r="98" fill="url(#glow)" class="breathe"/>
         <circle cx="104" cy="116" r="64" fill="#12122a"/>
         <g transform="translate(208,0) scale(-1,1)">
-          <path d="M 104 52 A 64 64 0 0 1 104 180 A 13.306 64 0 0 0 104 52 Z" fill="url(#lit)"/>
+          <path d="M 104 52 A 64 64 0 0 1 104 180 A 5.344 64 0 0 0 104 52 Z" fill="url(#lit)"/>
           <g clip-path="url(#disc)" fill="#c3b49a" opacity=".42">
             <circle cx="86" cy="96" r="11"/>
             <circle cx="124" cy="131" r="8"/>
@@ -147,22 +147,22 @@
       </g>
 
       <text x="200" y="64" font-size="15" fill="#8fd8ff">Wednesday, 16 December</text>
-      <text x="200" y="96" font-size="25" font-weight="700" fill="#ffffff">Waxing Crescent</text>
-      <text x="200" y="124" font-size="15"><tspan fill="#ffd97a">40% lit</tspan><tspan fill="#6f6a96">, </tspan><tspan fill="#c3b0ff">6.9 days old</tspan></text>
+      <text x="200" y="96" font-size="25" font-weight="700" fill="#ffffff">First Quarter</text>
+      <text x="200" y="124" font-size="15"><tspan fill="#ffd97a">46% lit</tspan><tspan fill="#6f6a96">, </tspan><tspan fill="#c3b0ff">7.5 days old</tspan></text>
       <g font-size="15" fill="#a9a3cf">
         <circle cx="205" cy="153" r="3.5" fill="#ffd97a"/>
-        <text x="218" y="158">Full moon in 8 days</text>
+        <text x="218" y="158">Full moon in 7 days</text>
         <circle cx="205" cy="179" r="3.5" fill="#8fd8ff"/>
-        <text x="218" y="184">New moon in 23 days</text>
+        <text x="218" y="184">New moon in 22 days</text>
       </g>
 
       <rect x="36" y="220" width="428" height="4" rx="2" fill="url(#track)"/>
-      <rect x="36" y="220" width="99.9" height="4" rx="2" fill="#ffd97a" fill-opacity=".75"/>
-      <circle cx="135.9" cy="222" r="4" fill="#ffd97a"/>
-      <circle cx="135.9" cy="222" r="4" fill="#ffd97a" class="ping"/>
+      <rect x="36" y="220" width="109.1" height="4" rx="2" fill="#ffd97a" fill-opacity=".75"/>
+      <circle cx="145.1" cy="222" r="4" fill="#ffd97a"/>
+      <circle cx="145.1" cy="222" r="4" fill="#ffd97a" class="ping"/>
       <g opacity=".62"><circle cx="50.0" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(100.0,0) scale(-1,1)"><path d="M 50.0 254 A 12 12 0 0 1 50.0 278 A 12.000 12 0 0 0 50.0 254 Z" fill="#cfc6f2"/></g><circle cx="50.0" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity=".62"><circle cx="107.14285714285714" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(214.28571428571428,0) scale(-1,1)"><path d="M 107.14285714285714 254 A 12 12 0 0 1 107.14285714285714 278 A 8.485 12 0 0 0 107.14285714285714 254 Z" fill="#cfc6f2"/></g><circle cx="107.14285714285714" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity="1"><circle cx="164.28571428571428" cy="266" r="18" fill="none" stroke="#ffd97a" stroke-opacity=".85" stroke-width="1.4"/><circle cx="164.28571428571428" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(328.57142857142856,0) scale(-1,1)"><path d="M 164.28571428571428 254 A 12 12 0 0 1 164.28571428571428 278 A 0.000 12 0 0 0 164.28571428571428 254 Z" fill="#fff6da"/></g><circle cx="164.28571428571428" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity=".62"><circle cx="221.42857142857142" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(442.85714285714283,0) scale(-1,1)"><path d="M 221.42857142857142 254 A 12 12 0 0 1 221.42857142857142 278 A 8.485 12 0 0 1 221.42857142857142 254 Z" fill="#cfc6f2"/></g><circle cx="221.42857142857142" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity=".62"><circle cx="278.57142857142856" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(557.1428571428571,0) scale(-1,1)"><path d="M 278.57142857142856 254 A 12 12 0 0 0 278.57142857142856 278 A 12.000 12 0 0 0 278.57142857142856 254 Z" fill="#cfc6f2"/></g><circle cx="278.57142857142856" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity=".62"><circle cx="335.7142857142857" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(671.4285714285714,0) scale(-1,1)"><path d="M 335.7142857142857 254 A 12 12 0 0 0 335.7142857142857 278 A 8.485 12 0 0 0 335.7142857142857 254 Z" fill="#cfc6f2"/></g><circle cx="335.7142857142857" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity=".62"><circle cx="392.85714285714283" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(785.7142857142857,0) scale(-1,1)"><path d="M 392.85714285714283 254 A 12 12 0 0 0 392.85714285714283 278 A 0.000 12 0 0 0 392.85714285714283 254 Z" fill="#cfc6f2"/></g><circle cx="392.85714285714283" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g><g opacity=".62"><circle cx="450.0" cy="266" r="12" fill="#0c0b1e"/><g transform="translate(900.0,0) scale(-1,1)"><path d="M 450.0 254 A 12 12 0 0 0 450.0 278 A 8.485 12 0 0 1 450.0 254 Z" fill="#cfc6f2"/></g><circle cx="450.0" cy="266" r="12" fill="none" stroke="#8fd8ff" stroke-opacity=".25"/></g>
       <text x="36" y="310" font-size="13" fill="#5f5b85">Seen from the southern sky over Brazil</text>
-      <text x="464" y="310" font-size="13" text-anchor="end" fill="#6f6a96">day 6.9 of 29.5</text></g>
+      <text x="464" y="310" font-size="13" text-anchor="end" fill="#6f6a96">day 7.5 of 29.5</text></g>
     </g>
   </g>
 </svg>
